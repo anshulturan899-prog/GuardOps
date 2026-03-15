@@ -1,0 +1,13 @@
+storage:
+  public: true
+  encryption: false
+
+network:
+  open_ports:
+    - 22
+    - 80
+    - 443
+
+access:
+  admin_access: true
+  users: 1
